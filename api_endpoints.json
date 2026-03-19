@@ -1,0 +1,404 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/v1/all/ec2",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/ec2/instances",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/ec2/security-groups",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/ec2/volumes",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/ecs",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/lambda",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/rds",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/route-tables",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/s3",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/security-groups",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/subnets",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/all/vpc",
+    "file": "all.js",
+    "prefix": "/api/v1/all"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/ec2/instances/:instanceId",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/account-settings",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/account-summary",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/analysis/inactive-keys",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/analysis/overprivileged",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/credential-report",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/export",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/federation/trusts",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/graph/trust",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/graph/users/:username",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/groups",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/groups/:groupName",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/groups/:groupName/policies",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/groups/:groupName/users",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/identity-providers",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/identity-providers/:providerName",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/permissions/roles/:roleName/effective",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/permissions/users/:username/effective",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/policies",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/policies/:policyArn",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/policies/:policyArn/entities",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/policies/:policyArn/versions",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/policies/customer",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/policies/managed",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/roles",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/roles/:roleName",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/roles/:roleName/policies",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/roles/:roleName/trust-policy",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/service-linked-roles",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/users",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/users/:username",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/users/:username/access-keys",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/users/:username/groups",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/users/:username/mfa-devices",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/users/:username/policies",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/visual/security-score",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/visual/summary",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/iam/visual/topology",
+    "file": "iam.js",
+    "prefix": "/api/v1/iam"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions",
+    "file": "regions.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/availability-zones",
+    "file": "regions.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/elastic-ips",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/instances",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/instances/:instanceId",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/key-pairs",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/launch-templates",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/network-interfaces",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/placement-groups",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/security-groups",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/snapshots",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/ec2/volumes",
+    "file": "ec2.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/services",
+    "file": "regions.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/regions/:region/summary",
+    "file": "regions.js",
+    "prefix": "/api/v1"
+  },
+  {
+    "method": "GET",
+    "path": "/ping",
+    "file": "app.js",
+    "prefix": ""
+  },
+  {
+    "method": "GET",
+    "path": "/scans/101",
+    "file": "app.js",
+    "prefix": ""
+  },
+  {
+    "method": "GET",
+    "path": "/test/scans",
+    "file": "app.js",
+    "prefix": ""
+  }
+]

@@ -1,0 +1,14 @@
+.env
+.env.test
+.env.local
+.dynamodb*
+.serverless
+.esbuild
+.idea
+.vscode
+.webpack
+node_modules
+package-lock.json
+yarn-error.log
+.DS_Store
+
