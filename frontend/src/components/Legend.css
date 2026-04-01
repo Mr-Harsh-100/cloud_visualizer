@@ -1,0 +1,43 @@
+.legend {
+  position: absolute;
+  bottom: 80px;
+  left: 16px;
+  background: rgba(13, 17, 23, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 14px;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+  min-width: 130px;
+}
+
+.legend__title {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #4b5563;
+  margin-bottom: 8px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.legend__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.legend__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 4px currentColor;
+}
+
+.legend__label {
+  font-size: 11px;
+  color: #9ca3af;
+  font-family: 'Inter', system-ui, sans-serif;
+}
