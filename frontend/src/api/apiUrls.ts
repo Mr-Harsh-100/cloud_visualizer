@@ -1,7 +1,7 @@
 // API Endpoints Registry
 
 export const apiUrls = {
-  stackDetails: '/stacks',
+  stackDetails: '/cloudformation/stacks',
   expandNode: '/nodes',
 } as const;
 

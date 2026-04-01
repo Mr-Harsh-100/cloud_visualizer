@@ -19,10 +19,6 @@ const App: React.FC = () => {
     handleExpandNode,
   } = useCloudFormation();
 
-  // Auto-load sample stack on mount
-  useEffect(() => {
-    loadStack('my-serverless-app');
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Inject onExpand into node data so nodes can call back to the hook
   const nodesWithCallbacks = nodes.map((node) => ({

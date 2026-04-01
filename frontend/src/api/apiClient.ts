@@ -5,7 +5,6 @@ const BASE_URL = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:3000';
 // Create a configured Axios instance
 export const axiosInstance = axios.create({
   baseURL: BASE_URL,
-  timeout: 15_000,
   headers: {
     'Content-Type': 'application/json',
   },
