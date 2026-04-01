@@ -20,8 +20,8 @@ import { sessionManager } from "./session.js";
 // Create STS client using the "wickes" profile
 const getBaseSTSClient = () => {
   return new STSClient({
-    region: config.region,
-    credentials: fromIni({ profile: config.profile })
+    region: process.env.REGION,
+    credentials: fromIni({ profile: process.env.PROFILE })
   });
 };
 

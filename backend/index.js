@@ -1,5 +1,4 @@
 import express from "express";
-import { config } from "./config/config.js";
 import authRoutes from "./routes/auth.js";
 import cloudformationRoutes from "./routes/cloudformation.js";
 
@@ -39,8 +38,9 @@ app.use((err, req, res, next) => {
 });
 
 // Start server
-app.listen(config.port, () => {
-  console.log(`Server running on port ${config.port}`);
-  console.log(`AWS Region: ${config.region}`);
-  console.log(`Session duration: ${config.sessionDuration} seconds`);
+const PORT = process.env.PORT
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+  console.log(`AWS Region: ${process.env.REGION}`);
+  console.log(`Session duration: ${process.env.SESSION_DURATION} seconds`);
 });
