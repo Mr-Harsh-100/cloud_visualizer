@@ -1,1 +1,0 @@
-// Global routes implementation
