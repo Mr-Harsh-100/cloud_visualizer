@@ -1,0 +1,144 @@
+.node-detail {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 300px;
+  background: linear-gradient(180deg, #12151f 0%, #0d1117 100%);
+  border-left: 1px solid rgba(255, 255, 255, 0.07);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  animation: slideIn 0.2s ease;
+  overflow-y: auto;
+  box-shadow: -8px 0 40px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+/* ── Header ── */
+.nd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-left: 3px solid transparent;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.nd-type {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  opacity: 0.9;
+}
+
+.nd-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #f1f5f9;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.nd-close {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: #9ca3af;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  margin-left: 8px;
+  transition: background 0.15s;
+}
+
+.nd-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #f1f5f9;
+}
+
+/* ── Sections ── */
+.nd-section {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.nd-section-title {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #4b5563;
+  margin-bottom: 10px;
+}
+
+.nd-id {
+  font-size: 11px;
+  font-family: ui-monospace, Consolas, monospace;
+  color: #63b3ed;
+  word-break: break-all;
+  background: rgba(99, 179, 237, 0.07);
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(99, 179, 237, 0.15);
+}
+
+/* ── Properties list ── */
+.nd-props {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nd-prop {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.025);
+  border-radius: 6px;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.nd-prop-key {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #4b5563;
+}
+
+.nd-prop-val {
+  font-size: 12px;
+  color: #d1d5db;
+  word-break: break-word;
+}
+
+/* ── Badges ── */
+.nd-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+}
+
+.nd-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
